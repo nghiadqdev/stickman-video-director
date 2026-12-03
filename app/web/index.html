@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stickman Studio</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="mark">▮▮</span>
+      <div>
+        <h1>Stickman Studio</h1>
+        <p class="sub">Kịch bản → giọng đọc → video B1 · chạy hoàn toàn trên máy bạn</p>
+      </div>
+    </div>
+    <div class="top-right">
+      <select id="project-select" title="Chọn dự án"></select>
+      <span id="env" class="env">đang kiểm tra…</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="card" id="tts-card">
+      <div class="card-head">
+        <h2>Máy chủ giọng đọc</h2>
+        <span class="pill" id="tts-state">đang kiểm tra…</span>
+      </div>
+      <div class="row">
+        <button id="tts-start" class="primary">Bật máy chủ</button>
+        <button id="tts-stop" class="ghost">Tắt</button>
+        <span id="tts-meta" class="hint"></span>
+      </div>
+      <p class="hint" id="tts-hint"></p>
+      <details id="tts-log-box">
+        <summary>Log khởi động</summary>
+        <pre id="tts-log" class="log"></pre>
+      </details>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>1 · Kịch bản</h2>
+        <span class="pill" id="stats">—</span>
+      </div>
+      <label class="field">
+        <span>Tiêu đề</span>
+        <input id="title" placeholder="Vì sao ta trì hoãn" />
+      </label>
+      <label class="field">
+        <span>Kịch bản <em>(mỗi dòng "Tên: nội dung" là một lượt nói)</em></span>
+        <textarea id="script" rows="12" spellcheck="false"></textarea>
+      </label>
+      <div class="row">
+        <button id="analyze" class="primary">Phân tích &amp; lưu</button>
+        <button id="new-project" class="ghost">Dự án mới</button>
+        <span id="save-hint" class="hint"></span>
+      </div>
+      <div id="warnings" class="warnings"></div>
+      <div id="speakers" class="speakers"></div>
+      <div id="cues" class="cues"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>2 · Tạo preview</h2>
+        <span class="pill">tối đa 30 giây</span>
+      </div>
+      <div class="mode-switch" role="tablist">
+        <button id="mode-template" class="mode" data-mode="template">Template (cơ bản)</button>
+        <button id="mode-ai" class="mode active" data-mode="ai">AI Director · Kino 1080p (khuyến nghị)</button>
+      </div>
+
+      <div id="panel-template">
+        <p class="hint">
+          Renderer nội bộ: nhanh, miễn phí, hình đơn giản (3 pose, 9 prop).
+        </p>
+        <div class="row">
+          <button id="create" class="primary" disabled>Tạo preview 30 giây</button>
+          <button id="cancel" class="ghost hidden">Huỷ</button>
+          <span id="create-hint" class="hint"></span>
+        </div>
+        <div id="job-preview" class="job hidden"></div>
+      </div>
+
+      <div id="panel-ai" class="hidden">
+        <p class="hint" id="ai-status">Đang kiểm tra AI…</p>
+        <div class="row">
+          <label class="field-inline">Theme
+            <select id="kino-theme">
+              <option value="auto" selected>tự động theo chủ đề</option>
+              <option value="paper">paper</option>
+              <option value="light">light</option>
+              <option value="studio">studio</option>
+              <option value="sunset">sunset</option>
+              <option value="blueprint">blueprint</option>
+              <option value="dark">dark</option>
+              <option value="neon">neon</option>
+              <option value="chalkboard">chalkboard</option>
+            </select>
+          </label>
+          <label class="field-inline">Nhạc
+            <select id="kino-music">
+              <option value="auto" selected>tự động theo chủ đề</option>
+              <option value="lofi">lofi</option>
+              <option value="uplifting">uplifting</option>
+              <option value="calm-piano">calm-piano</option>
+              <option value="corporate">corporate</option>
+              <option value="playful">playful</option>
+              <option value="suspense">suspense</option>
+              <option value="epic">epic</option>
+              <option value="ambient">ambient</option>
+              <option value="pop">pop</option>
+            </select>
+          </label>
+          <button id="cast-run" class="ghost">Chọn nhân vật</button>
+          <button id="kino-create" class="primary" disabled>Tạo bằng AI (1080p)</button>
+        </div>
+        <div id="cast" class="cast"></div>
+        <p class="hint">
+          DeepSeek đọc kịch bản và viết code cảnh có bối cảnh, hành động và camera;
+          Kino render 1080p với 58 pose, 202 prop, intro/outro tự động.
+          Tốn token AI, không tốn tiền sinh ảnh.
+        </p>
+        <div id="job-kino" class="job hidden"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>3 · Xem &amp; duyệt</h2>
+        <span class="pill" id="stage-pill">chưa có</span>
+      </div>
+
+      <div id="preview-box" class="hidden">
+        <video id="preview-video" controls playsinline preload="metadata"></video>
+        <div class="row">
+          <a id="preview-srt" class="ghost" download>Tải phụ đề .srt</a>
+          <label class="check"><input type="checkbox" id="approve-check" /> Tôi đã xem và đồng ý với bản này</label>
+          <button id="render-full" class="primary" disabled>Render toàn bộ</button>
+        </div>
+        <p class="hint" id="preview-meta"></p>
+      </div>
+
+      <div id="job-full" class="job hidden"></div>
+
+      <div id="kino-box" class="hidden">
+        <video id="kino-video" controls playsinline preload="metadata">
+          <track id="kino-track" kind="subtitles" srclang="vi" label="Tiếng Việt" default />
+        </video>
+        <div class="row">
+          <a id="kino-mp4" class="ghost" download>Tải MP4 (1080p)</a>
+          <a id="kino-srt" class="ghost" download>Tải phụ đề .srt</a>
+        </div>
+        <p class="hint" id="kino-meta"></p>
+        <p class="hint">Video có track âm thanh AAC. Nếu không nghe thấy, kiểm tra loa máy,
+          âm lượng tab trình duyệt và nút loa trên trình phát.</p>
+      </div>
+
+      <div id="film-box" class="hidden">
+        <video id="film-video" controls playsinline preload="metadata"></video>
+        <div class="row">
+          <a id="film-mp4" class="ghost" download>Tải MP4</a>
+          <a id="film-srt" class="ghost" download>Tải phụ đề</a>
+        </div>
+        <p class="hint" id="film-meta"></p>
+      </div>
+
+      <p class="hint" id="empty-hint">Chưa có video. Hãy phân tích kịch bản rồi tạo preview.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>B1-template · không phải bản sao sample Ryan V4. Duyệt của bạn là duyệt người dùng, không phải chứng nhận độc lập.</span>
+    <span class="mono" id="config"></span>
+  </footer>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

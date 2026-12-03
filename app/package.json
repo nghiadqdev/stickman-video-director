@@ -1,0 +1,24 @@
+{
+  "name": "stickman-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local web studio that turns a Vietnamese script into a B1 stickman video using the installed directing-stickman-videos runtime.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "doctor": "node server/doctor.mjs",
+    "smoke": "node server/tts-smoke.mjs",
+    "plan": "node server/plan-smoke.mjs",
+    "manifest": "node server/manifest-smoke.mjs",
+    "render": "node server/render-cli.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "director": "node server/ai-director.mjs"
+  },
+  "optionalDependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "ffprobe-static": "^3.1.0"
+  }
+}

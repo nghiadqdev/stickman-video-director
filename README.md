@@ -1,17 +1,17 @@
 <div align="center">
 
-[**🇺🇸 EN**](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md)
+[🇺🇸 EN](README.en.md) · [🇨🇳 简中](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇫🇷 FR](README.fr.md) · [🇧🇷 PT-BR](README.pt-BR.md) · [🇹🇷 TR](README.tr.md) · [🇮🇩 ID](README.id.md)
 
 # 🎬 Stickman Video Director
 
-**Scale your faceless channel with automated stickman animations.**
+Scale your faceless channel with automated stickman animations.
 
 [![GitHub Stars](https://img.shields.io/github/stars/kaomei/stickman-video-director?style=flat-square)](https://github.com/kaomei/stickman-video-director/stargazers)
 ![MIT License](https://img.shields.io/badge/License-MIT-16a34a?style=flat-square)
 
 Turn raw scripts into high-retention animated explainers in minutes — across 13 battle-tested styles, complete with voiceovers, dynamic camera moves, and sound design.
 
-**No After Effects. No $50/mo SaaS tax. Ship daily without burnout.**
+No After Effects. No $50/mo SaaS tax. Ship daily without burnout.
 
 [Quickstart](#quick-start) · [Showcase](#style-gallery) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Community](#community)
 
@@ -101,7 +101,7 @@ Turn raw scripts into high-retention animated explainers in minutes — across 1
 
 ## 🎬 Two video creation modes: Model Engine vs Code Engine
 
-**One stickman director, two ways to create your visuals**: A uses video models to generate continuous shots; B uses code to animate layered assets. With the right tools, an Agent can take either approach through to a finished video, following the selected style’s specifications.
+One stickman director, two ways to create your visuals: A uses video models to generate continuous shots; B uses code to animate layered assets. With the right tools, an Agent can take either approach through to a finished video, following the selected style’s specifications.
 
 <table>
 <thead>
@@ -208,8 +208,8 @@ First, give me a story outline, an audio plan, and a storyboard.
 After I approve them, provide self-contained video generation prompts for each scene.
 ```
 
-- **Production workflow:** After approving the storyboard, you can generate the clips manually or ask your agent to generate them using its browser tools. Start with a low-resolution test. Once you approve the result, your agent can handle the remaining clips and assemble the full video, adding subtitles and audio as needed.
-- **Recommended platform:** Use Google Flow to get closer to the sample results. For your first video, see the [detailed tutorial on X](https://x.com/CrazyKaomei/status/2102311241046008268).
+- Production workflow: After approving the storyboard, you can generate the clips manually or ask your agent to generate them using its browser tools. Start with a low-resolution test. Once you approve the result, your agent can handle the remaining clips and assemble the full video, adding subtitles and audio as needed.
+- Recommended platform: Use Google Flow to get closer to the sample results. For your first video, see the [detailed tutorial on X](https://x.com/CrazyKaomei/status/2102311241046008268).
 
 <a id="autopilot-start"></a>
 
@@ -225,8 +225,8 @@ First, check that the local tools for image generation and rendering are set up.
 After I approve both, automatically prepare all assets, write the code, and render the complete video locally.
 ```
 
-- **Production workflow:** After you approve the script and the preview of the opening 20 seconds with audio, the agent prepares the assets, animation, subtitles, and audio to match the selected style, then renders the full video locally and provides a preview.
-- **Targeted edits:** If you’re unhappy with part of the visuals or audio, ask the AI to adjust just that section while keeping the approved parts.
+- Production workflow: After you approve the script and the preview of the opening 20 seconds with audio, the agent prepares the assets, animation, subtitles, and audio to match the selected style, then renders the full video locally and provides a preview.
+- Targeted edits: If you’re unhappy with part of the visuals or audio, ask the AI to adjust just that section while keeping the approved parts.
 
 ### Step 3: Create a thumbnail, title, and description
 
@@ -254,8 +254,8 @@ Styles are numbered A1, A2, A3… Each style includes its own animated samples.
 
 A round head and a handful of lines can make a complicated idea click. With the clutter stripped away, every gesture and visual metaphor matters: anxiety becomes a cage; attention becomes a battery running low.
 
-- **The look**: Crisp black ink on white, or a more dramatic white-on-black version. A few bright accents put the important detail in focus.
-- **Made for**: Science, psychology, personal growth, business breakdowns, and concepts that become clearer with the right visual analogy.
+- The look: Crisp black ink on white, or a more dramatic white-on-black version. A few bright accents put the important detail in focus.
+- Made for: Science, psychology, personal growth, business breakdowns, and concepts that become clearer with the right visual analogy.
 
 | A1.1 · Black on white | A1.2 · White on black |
 |:---:|:---:|
@@ -270,8 +270,8 @@ A round head and a handful of lines can make a complicated idea click. With the 
 
 Red beanie. Yellow shirt. A character you recognize at a glance. Follow them from floating tech interfaces into city streets and the wilderness, turning a tool demo or a personal turning point into a character-led story.
 
-- **The look**: Minimal Tech pairs white space with glass-like interfaces and cyan light. Colorful Story adds richer settings, depth, and mood-driven lighting.
-- **Made for**: AI tools, tech products, tutorials, personal growth, everyday experiences, and adventures.
+- The look: Minimal Tech pairs white space with glass-like interfaces and cyan light. Colorful Story adds richer settings, depth, and mood-driven lighting.
+- Made for: AI tools, tech products, tutorials, personal growth, everyday experiences, and adventures.
 
 | A2.1 · Minimal Tech | A2.2 · Colorful Story |
 |:---:|:---:|
@@ -284,10 +284,10 @@ Red beanie. Yellow shirt. A character you recognize at a glance. Follow them fro
 
 ### A3: Prehistoric Cave
 
-No phones. No offices. So why are the cavemen still stuck working? Visually inspired by YouTube’s [@Zenn0009](https://www.youtube.com/@Zenn0009) (**200K subscribers**). Drop modern problems into a world of caves, campfires, and animal skins, and watch familiar frustrations turn into absurd little stories with a sting.
+No phones. No offices. So why are the cavemen still stuck working? Visually inspired by YouTube’s [@Zenn0009](https://www.youtube.com/@Zenn0009) (200K subscribers). Drop modern problems into a world of caves, campfires, and animal skins, and watch familiar frustrations turn into absurd little stories with a sting.
 
-- **The look**: Rough hand-drawn lines, earthy settings, and big reactions. Character interactions, reaction shots, and comic pauses do the storytelling.
-- **Made for**: Workplace satire, human nature, prehistoric what-ifs, dark comedy, fables, and English-learning stories for children.
+- The look: Rough hand-drawn lines, earthy settings, and big reactions. Character interactions, reaction shots, and comic pauses do the storytelling.
+- Made for: Workplace satire, human nature, prehistoric what-ifs, dark comedy, fables, and English-learning stories for children.
 
 | Example 1: "How Did Humans Get Their First Job?" | Example 2: "The First Discovery of Fire" |
 |:---:|:---:|
@@ -302,8 +302,8 @@ No phones. No offices. So why are the cavemen still stuck working? Visually insp
 
 The message you feel you must answer. The afternoon you finally keep for yourself. Small moments in stations, bedrooms, and corner cafés give hard-to-name feelings a place to live—and viewers a chance to recognize themselves.
 
-- **The look**: Colorful everyday settings, gentle light, and understated gestures. A close-up catches hesitation; a wider shot leaves room to breathe.
-- **Made for**: Relationships, everyday emotions, personal growth, habits, and warm stories that still make room for anxiety and exhaustion.
+- The look: Colorful everyday settings, gentle light, and understated gestures. A close-up catches hesitation; a wider shot leaves room to breathe.
+- Made for: Relationships, everyday emotions, personal growth, habits, and warm stories that still make room for anxiety and exhaustion.
 
 | Example 1: Message anxiety on the commute | Example 2: Making time for yourself |
 |:---:|:---:|
@@ -319,8 +319,8 @@ The message you feel you must answer. The afternoon you finally keep for yoursel
 
 Samurai have bills to pay. An Egyptian cat can steal the scene. Step into the streets, temples, and camps of the past, turning a historical detail into something a character actually has to deal with.
 
-- **The look**: White round heads, bold ink outlines, and colorful period settings. Costumes, buildings, and props establish the era; reactions and playful contrasts bring it to life.
-- **Made for**: World history, curious civilizations, everyday life in the past, historical figures, and humorous history shorts.
+- The look: White round heads, bold ink outlines, and colorful period settings. Costumes, buildings, and props establish the era; reactions and playful contrasts bring it to life.
+- Made for: World history, curious civilizations, everyday life in the past, historical figures, and humorous history shorts.
 
 | Example 1: Edo Japan · A samurai's everyday life | Example 2: Ancient Egypt · Cats and mummies |
 |:---:|:---:|
@@ -335,10 +335,10 @@ Style and prompt contribution: [Lawal Ridwan / @leksautomate](https://github.com
 
 ### A6: Amber Noir
 
-What if you woke up and everything cost ten thousand times less? The visual inspiration is YouTube's [@IfverseTales](https://www.youtube.com/@IfverseTales) (**60K subscribers gained in 3 weeks**). An orange-hooded figure moves through golden light and deep plum shadows, turning a casual hypothetical into a cinematic story about temptation, consequences, and unexpected turns.
+What if you woke up and everything cost ten thousand times less? The visual inspiration is YouTube's [@IfverseTales](https://www.youtube.com/@IfverseTales) (60K subscribers gained in 3 weeks). An orange-hooded figure moves through golden light and deep plum shadows, turning a casual hypothetical into a cinematic story about temptation, consequences, and unexpected turns.
 
-- **The look**: Amber highlights, dark silhouettes, and layered city scenes. Character actions and restrained camera movement build curiosity without a talking presenter.
-- **Made for**: What-if scenarios, modern fables, psychology, unexpected discoveries, and stories with a twist.
+- The look: Amber highlights, dark silhouettes, and layered city scenes. Character actions and restrained camera movement build curiosity without a talking presenter.
+- Made for: What-if scenarios, modern fables, psychology, unexpected discoveries, and stories with a twist.
 
 | Example 1: What if everything cost 10,000 times less? | Example 2: The Era of Collapsing Prices |
 |:---:|:---:|
@@ -353,8 +353,8 @@ What if you woke up and everything cost ten thousand times less? The visual insp
 
 A fine-line stickman steps into richly drawn vintage scenery, turning everyday mishaps into theatrical comedy through elastic gestures, expressive faces and continuous character acting. Muted sage, ivory and tiny faded-red accents preserve the period charm while keeping the actor clear.
 
-- **Visual highlights**：A consistent white circular face, two curved hair tufts and a thin-line body; confident ink contours, matte painted textures, prop interaction and expressive editing.
-- **Best for**：Absurd comedy, everyday fables, twist stories and music-led shorts.
+- Visual highlights：A consistent white circular face, two curved hair tufts and a thin-line body; confident ink contours, matte painted textures, prop interaction and expressive editing.
+- Best for：Absurd comedy, everyday fables, twist stories and music-led shorts.
 
 | Example 1: Chased by a cloud | Example 2: A rainy street |
 |:---:|:---:|
@@ -384,8 +384,8 @@ Styles are numbered B1, B2, B3… Each style includes its own complete sample vi
 
 Like a friend sketching an idea as they explain it. Expressive faces, black linework, and a few colorful props turn abstract knowledge into little scenes—and product benefits into situations people recognize.
 
-- **The look**: Near-white paper, lively hand-drawn marks, and purposeful headline text. Expressions, props, and subtle animation carry the explanation without crowding the screen.
-- **Made for**: YouTube explainers, education, psychology, personal growth, workplace stories, and product introductions.
+- The look: Near-white paper, lively hand-drawn marks, and purposeful headline text. Expressions, props, and subtle animation carry the explanation without crowding the screen.
+- Made for: YouTube explainers, education, psychology, personal growth, workplace stories, and product introductions.
 
 <table width="100%">
   <tr>
@@ -408,10 +408,10 @@ Like a friend sketching an idea as they explain it. Expressive faces, black line
 
 ### B2: Colorful Hand-Drawn
 
-Why does your mind get louder the harder you try to sleep? Inspired by YouTube's [@PsychToonsHQ](https://www.youtube.com/@PsychToonsHQ) (**200K subscribers**), warm paper textures, soft colors, and handwritten touches turn sleeplessness, procrastination, and distraction into little stories that feel uncomfortably familiar.
+Why does your mind get louder the harder you try to sleep? Inspired by YouTube's [@PsychToonsHQ](https://www.youtube.com/@PsychToonsHQ) (200K subscribers), warm paper textures, soft colors, and handwritten touches turn sleeplessness, procrastination, and distraction into little stories that feel uncomfortably familiar.
 
-- **The look**: Fine ink lines, colorful everyday settings, and ivory paper captions. Close-ups, illustrated metaphors, and gentle motion reveal the psychology behind a small habit.
-- **Made for**: Everyday psychology, sleep, habits, attention, personal growth, and relatable life explainers.
+- The look: Fine ink lines, colorful everyday settings, and ivory paper captions. Close-ups, illustrated metaphors, and gentle motion reveal the psychology behind a small habit.
+- Made for: Everyday psychology, sleep, habits, attention, personal growth, and relatable life explainers.
 
 <table width="100%">
   <tr>
@@ -435,10 +435,10 @@ Why does your mind get louder the harder you try to sleep? Inspired by YouTube's
 
 ### B3: Retro TV
 
-Like stumbling across a curious late-night broadcast. Inspired by YouTube's [@BradikininVideos](https://www.youtube.com/@BradikininVideos) (**55K subscribers gained in 3 weeks**), rounded white-and-gray characters, faint bloom, and analog texture turn an ordinary question into a satisfying discovery.
+Like stumbling across a curious late-night broadcast. Inspired by YouTube's [@BradikininVideos](https://www.youtube.com/@BradikininVideos) (55K subscribers gained in 3 weeks), rounded white-and-gray characters, faint bloom, and analog texture turn an ordinary question into a satisfying discovery.
 
-- **The look**: Luminous figures against dark screens, clean white text, and subtle scanlines. Scene changes and small reactions give science a playful edge—and strange events a little suspense.
-- **Made for**: Everyday science, psychology, animal behavior, curious facts, and short mysteries.
+- The look: Luminous figures against dark screens, clean white text, and subtle scanlines. Scene changes and small reactions give science a playful edge—and strange events a little suspense.
+- Made for: Everyday science, psychology, animal behavior, curious facts, and short mysteries.
 
 <table width="100%">
   <tr>
@@ -463,11 +463,11 @@ Like stumbling across a curious late-night broadcast. Inspired by YouTube's [@Br
 
 ### B4: Survival Thriller
 
-A countdown. A late-night call. A rule you must never break. Ordinary places become traps in a look inspired by YouTube's [@BeanieSurvives](https://www.youtube.com/@BeanieSurvives) (**100K subscribers gained in 3 weeks**). Round white heads, white gloves, and stark light and shadow give simple characters an unsettling world to inhabit.
+A countdown. A late-night call. A rule you must never break. Ordinary places become traps in a look inspired by YouTube's [@BeanieSurvives](https://www.youtube.com/@BeanieSurvives) (100K subscribers gained in 3 weeks). Round white heads, white gloves, and stark light and shadow give simple characters an unsettling world to inhabit.
 
-- **The look**: Half-shadowed openings, unnerving close-ups, and threats emerging from the dark. Small changes in expression, light, and props build suspense without explaining every image.
-- **The sound**: Brian draws you in from the opening. A quiet, continuous ambient bed carries the tension; story-driven effects make the danger audible without overwhelming the narration.
-- **Made for**: Survival rules, urban legends, disaster escapes, and suspense with a twist.
+- The look: Half-shadowed openings, unnerving close-ups, and threats emerging from the dark. Small changes in expression, light, and props build suspense without explaining every image.
+- The sound: Brian draws you in from the opening. A quiet, continuous ambient bed carries the tension; story-driven effects make the danger audible without overwhelming the narration.
+- Made for: Survival rules, urban legends, disaster escapes, and suspense with a twist.
 
 <table width="100%">
   <tr>
@@ -495,9 +495,9 @@ A countdown. A late-night call. A rule you must never break. Ordinary places bec
 
 Give your favorite avatar a starring role—permission is required to use well-known characters. Your presenter takes the mic in the corner while expressive stickmen act out the idea—dragged around by bills, flattened by pressure, or caught in a visual punchline. Even abstract ideas become something viewers can see and remember.
 
-- **The look**: Warm paper textures, a distinctive presenter, and bold black-and-red type. Exaggerated weight, recoil, and transforming props turn explanations into visual metaphors.
-- **The sound**: Clear narration leads, with lip sync, expressions, and captions following the voice. Sound effects land on the action; light music stays out of the way.
-- **Made for**: Explainers, everyday psychology, observations, pop culture, and witty commentary.
+- The look: Warm paper textures, a distinctive presenter, and bold black-and-red type. Exaggerated weight, recoil, and transforming props turn explanations into visual metaphors.
+- The sound: Clear narration leads, with lip sync, expressions, and captions following the voice. Sound effects land on the action; light music stays out of the way.
+- Made for: Explainers, everyday psychology, observations, pop culture, and witty commentary.
 
 <table width="100%">
   <tr>
@@ -523,11 +523,11 @@ Give your favorite avatar a starring role—permission is required to use well-k
 
 ### B6: Dynamic Meme Animation
 
-Expressive meme faces, loose hand-drawn lines and soft colors turn unusual stories into lively short cartoons. The style is inspired by YouTube [@RicksClips3000](https://www.youtube.com/@RicksClips3000) (**about 180,000 subscribers**). Wide scenes give characters, props and camera moves room to play.
+Expressive meme faces, loose hand-drawn lines and soft colors turn unusual stories into lively short cartoons. The style is inspired by YouTube [@RicksClips3000](https://www.youtube.com/@RicksClips3000) (about 180,000 subscribers). Wide scenes give characters, props and camera moves room to play.
 
-- **Visuals**: Ink lines of varying weight, matte paint and soft lighting keep the head, body and scenery in a consistent hand-drawn style, **with better results in portrait**.
-- **Motion**: Lateral tracking, layered depth, handoffs and reaction close-ups follow the story, with clear pauses for each visual punchline.
-- **Best for**: Historical oddities, con stories, absurd comedy and short stories with a twist.
+- Visuals: Ink lines of varying weight, matte paint and soft lighting keep the head, body and scenery in a consistent hand-drawn style, with better results in portrait.
+- Motion: Lateral tracking, layered depth, handoffs and reaction close-ups follow the story, with clear pauses for each visual punchline.
+- Best for: Historical oddities, con stories, absurd comedy and short stories with a twist.
 
 <table width="100%">
   <tr>
@@ -559,9 +559,9 @@ New Code Engine styles and procedural animations are in preparation. [Star the p
 
 ## 🖼️ High-CTR Thumbnail & Publishing Kit
 
-**Your video is only as good as the click.** Once your animation is complete, orchestrate matched thumbnail art, high-CTR titles, and viewer engagement hooks in the same workflow.
+Your video is only as good as the click. Once your animation is complete, orchestrate matched thumbnail art, high-CTR titles, and viewer engagement hooks in the same workflow.
 
-An integrated finishing pack for both **Model Engine and Code Engine**: generates visual hooks tailored to your video's approved character and art style, complete with ready-to-publish YouTube metadata.
+An integrated finishing pack for both Model Engine and Code Engine: generates visual hooks tailored to your video's approved character and art style, complete with ready-to-publish YouTube metadata.
 
 <table width="100%">
   <tr>
@@ -593,11 +593,11 @@ An integrated finishing pack for both **Model Engine and Code Engine**: generate
 
 ### What the kit delivers:
 
-- **Thumbnail Image**: One landscape 16:9 cover matched to your video’s approved character style, color palette, and core conflict. Generated directly when a suitable image tool is available and any required cost is approved.
-- **5 High-CTR Title Variants**: Formulated for search intent, curiosity gaps, and broad viewer appeal.
-- **YouTube Studio Description & SEO**: Topic summary, relevant tags, and timestamps when supported by the final cut or a verified timeline.
-- **Pinned Comment Hook**: One relevant question inviting genuine viewer discussion.
-- **Pre-Publish Checklist**: Mobile safe zones, contrast, content accuracy, and media-rights review status. Content-ID clearance and monetization eligibility are not guaranteed.
+- Thumbnail Image: One landscape 16:9 cover matched to your video’s approved character style, color palette, and core conflict. Generated directly when a suitable image tool is available and any required cost is approved.
+- 5 High-CTR Title Variants: Formulated for search intent, curiosity gaps, and broad viewer appeal.
+- YouTube Studio Description & SEO: Topic summary, relevant tags, and timestamps when supported by the final cut or a verified timeline.
+- Pinned Comment Hook: One relevant question inviting genuine viewer discussion.
+- Pre-Publish Checklist: Mobile safe zones, contrast, content accuracy, and media-rights review status. Content-ID clearance and monetization eligibility are not guaranteed.
 
 ### How to trigger it:
 
@@ -630,13 +630,13 @@ Yes. Stickman Video Director is 100% free and open-source under the MIT license.
 
 ### Q2. How do I maintain character consistency?
 
-**B · Code Engine**: Uses a code-driven production workflow. Character image assets are created before the video is produced and reused across scenes, so character consistency is relatively stable.
+B · Code Engine: Uses a code-driven production workflow. Character image assets are created before the video is produced and reused across scenes, so character consistency is relatively stable.
 
-**A · Model Engine**: Primarily relies on text-to-video generation. If a character has a complex hairstyle, outfit, or other features that are difficult to reproduce consistently from text alone, add a stick-figure character reference image and keep using it for subsequent clips to make the results more consistent.
+A · Model Engine: Primarily relies on text-to-video generation. If a character has a complex hairstyle, outfit, or other features that are difficult to reproduce consistently from text alone, add a stick-figure character reference image and keep using it for subsequent clips to make the results more consistent.
 
 ### Q3. Which tools should I use? Do I need a specific image-generation model?
 
-**I recommend Codex for results closest to the examples.** I created and tested the B Mode showcase videos in Codex; you do not need to write code yourself. Other agents can install the Skill, but differences in models, tool configuration, and execution can affect the results.
+I recommend Codex for results closest to the examples. I created and tested the B Mode showcase videos in Codex; you do not need to write code yourself. Other agents can install the Skill, but differences in models, tool configuration, and execution can affect the results.
 
 My examples use GPT's built-in model without a separate image-generation API. Other agents should use their available image tools; B5 real-person or complex hosts need generated or approved image assets, not code-drawn substitutes. Voice credits describe the examples, not a required provider. Ask your agent to configure your preferred service, then check a short sample before making the full video. Style presets are defaults, not restrictions: ask your agent to change fonts, text effects, or the video language and adapt the layout to your request.
 
@@ -646,11 +646,11 @@ Yes. You can paste a rough idea, a shower thought, a news link, or an entire blo
 
 ### Q5. How does the AI ensure the video has high viewer retention and isn't boring?
 
-Traditional AI tools just spit out literal illustrations of text. Stickman Video Director applies real **visual storytelling psychology**:
+Traditional AI tools just spit out literal illustrations of text. Stickman Video Director applies real visual storytelling psychology:
 
-- **The 3-Second Hook**: Transforms your opening sentence into an immediate visual contradiction or curiosity gap to stop viewers from scrolling away.
-- **Visual Metaphors**: Converts abstract boring concepts into comedic visual jokes (e.g., anxiety depicted as a shrinking hamster wheel, burnout as a 1% battery bar).
-- **Pacing & Comic Pauses**: Inserts structured pauses, reaction shots, and sound effect cues (SFX) to mirror the comedic timing of creators like Casually Explained.
+- The 3-Second Hook: Transforms your opening sentence into an immediate visual contradiction or curiosity gap to stop viewers from scrolling away.
+- Visual Metaphors: Converts abstract boring concepts into comedic visual jokes (e.g., anxiety depicted as a shrinking hamster wheel, burnout as a 1% battery bar).
+- Pacing & Comic Pauses: Inserts structured pauses, reaction shots, and sound effect cues (SFX) to mirror the comedic timing of creators like Casually Explained.
 
 ### Q6. Can I monetize these videos on YouTube and TikTok?
 
@@ -666,15 +666,15 @@ You don’t need to write code yourself or buy a high-end GPU. A can use online 
 
 ## ⭐ Road to 20,000 Stars & Creator Ecosystem
 
-**Every star fuels the next drop!** Together, we’re building a 100% free, open-source studio to help solo creators run faceless channels without $50/mo SaaS subscriptions.
+Every star fuels the next drop! Together, we’re building a 100% free, open-source studio to help solo creators run faceless channels without $50/mo SaaS subscriptions.
 
-- [x] **1,000 Stars**: Shipped Model Engine + 5 core visual styles
-- [x] **3,000 Stars**: Shipped Code Engine for 1-click video generation
-- [x] **6,000 Stars**: Shipped 10+ high-quality new visual styles
-- [ ] **🔥 10,000 Stars**:
+- [x] 1,000 Stars: Shipped Model Engine + 5 core visual styles
+- [x] 3,000 Stars: Shipped Code Engine for 1-click video generation
+- [x] 6,000 Stars: Shipped 10+ high-quality new visual styles
+- [ ] 🔥 10,000 Stars:
   - 1,000+ YouTube script prompts shared by modes A and B
   - [B audio library](skills/directing-stickman-videos/references/b-audio-library.md): 774 SFX/transitions + 31 music tracks + 85 short musical stingers, with B-style/beat recommendations, offline export, item-level licenses and required credits
-- [ ] **20,000 Stars**:
+- [ ] 20,000 Stars:
   - Launch Stickman AI Studio — from idea to finished video, on autopilot
   - More surprises ahead — let’s discover them together
 
@@ -694,12 +694,12 @@ You don’t need to write code yourself or buy a high-end GPU. A can use online 
 
 We are actively training new specialized engines for the most requested faceless YouTube niches:
 
-- **OverSimplified History & Lore** — Tiny historical figures, conquest arrows & satirical battle maps
-- **Stickman Combat & Speedlines** — Alan-Becker-style dynamic combat, martial arts & impact frames
-- **Dark Psychology & Stoic Noir** — Moody silhouettes, glowing eyes & 48-Laws-of-Power storytelling
-- **Wall Street & Silicon Valley Parody** — Suit-and-tie stickmen, crashing charts & corporate roasts
-- **Two-Mic Podcast & Stand-Up** — Snappy dialogue comedy, interview repurposing & character banter
-- **Internet Mysteries & Urban Legends** — Eerie pencil sketches, analog glitch & Reddit mystery lore
+- OverSimplified History & Lore — Tiny historical figures, conquest arrows & satirical battle maps
+- Stickman Combat & Speedlines — Alan-Becker-style dynamic combat, martial arts & impact frames
+- Dark Psychology & Stoic Noir — Moody silhouettes, glowing eyes & 48-Laws-of-Power storytelling
+- Wall Street & Silicon Valley Parody — Suit-and-tie stickmen, crashing charts & corporate roasts
+- Two-Mic Podcast & Stand-Up — Snappy dialogue comedy, interview repurposing & character banter
+- Internet Mysteries & Urban Legends — Eerie pencil sketches, analog glitch & Reddit mystery lore
 
 <a id="community"></a>
 
@@ -707,10 +707,10 @@ We are actively training new specialized engines for the most requested faceless
 
 Got a style idea or want to get featured? Join our [Telegram Community](https://telegram.me/stickmanskill):
 
-- **Request a Style**: Send a visual reference link + the niche you want to cover.
-- **Get Featured**: Made a video with this tool? Send your link to be showcased in this README and on our official YouTube channel!
+- Request a Style: Send a visual reference link + the niche you want to cover.
+- Get Featured: Made a video with this tool? Send your link to be showcased in this README and on our official YouTube channel!
 
-🔔 **Follow [@CrazyKaomei](https://x.com/CrazyKaomei) on X for daily video workflows, automation tools, and channel growth SOPs.**
+🔔 Follow [@CrazyKaomei](https://x.com/CrazyKaomei) on X for daily video workflows, automation tools, and channel growth SOPs.
 
 ## 📄 License
 
@@ -719,3 +719,6 @@ Released under the [MIT License](https://github.com/kaomei/stickman-video-direct
 Third-party music, sound effects, and other assets remain subject to their own licenses and attribution requirements. See the corresponding asset notices.
 
 Provided “as is,” without warranty. See [LICENSE](https://github.com/kaomei/stickman-video-director/blob/main/LICENSE) for the full terms.
+
+
+
